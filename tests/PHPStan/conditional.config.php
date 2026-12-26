@@ -17,10 +17,5 @@ if (InstalledVersions::satisfies(new VersionParser(), 'symfony/messenger', '<7.1
         'path' => __DIR__ . '/../../src/MessageBusDoctrine/Middleware/ClearEntityManagerMiddleware.php',
         'count' => 1,
     ];
-    $config['parameters']['ignoreErrors'][] = [
-        'message' => '#^Property Nepada\\\\MessageBusDoctrine\\\\Middleware\\\\ClearEntityManagerMiddleware\\:\\:\\$clearOnError is never read, only written\\.$#',
-        'path' => __DIR__ . '/../../src/MessageBusDoctrine/Middleware/ClearEntityManagerMiddleware.php',
-        'count' => 1,
-    ];
 }
 return $config;
